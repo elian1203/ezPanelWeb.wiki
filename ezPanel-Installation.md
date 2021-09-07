@@ -3,8 +3,7 @@ The installation of this expects you to be comfortable with using the Linux term
 
 The panel is split into two parts: daemon and web. You will want to install the daemon and ensure everything is operational with it, then you will want to install the web portion.
 
-See the following wiki pages to install each component
+See the following wiki pages to install each component:
 
-[Daemon Installation](Daemon-Installation)
-
-[Web Installation](Web-Installation)
+[[Daemon Installation|Daemon-Installation]]\
+[[Web Installation|Web-Installation]]
