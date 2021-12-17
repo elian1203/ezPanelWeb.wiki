@@ -12,7 +12,7 @@ sudo apt install openjdk-11-jdk
 
         sudo mkdir /opt/ezpanel
         sudo mv ezPanelDaemon.jar /opt/ezpanel/ezPanelDaemon.jar
-5. Start the daemon (user the credentials you made in the MySQL console)
+5. Start the daemon (use the credentials you made in the MySQL console)
         java -jar /opt/ezpanel/ezPanelDaemon.jar 127.0.0.1 ezpanel [mysql user] [mysql password]
 
 If you see no errors running the command your set up is successful! Unfortunately there is a bit more to it. You want to register the daemon as a service so that you have the benefit of it auto-starting upon reboot and so that you don't have to sit there with your terminal open\
